@@ -1,0 +1,24 @@
+{
+  "reciters": {
+    "husary": {
+      "ar_name": "الحصري",
+      "en_name": "Al-Husary",
+      "riwayah": "hafs",
+      "mode": "murattal",
+      "level": "word",
+      "timing_version": 1,
+      "min_app_version": 1,
+      "timing_size": 184320,
+      "timing_links": [
+        "الرابط الأول (jsDelivr)",
+        "الرابط الثاني (GitHub Raw)"
+      ],
+      "audio_links": [
+        {
+          "url": "https://cdn.mp3quran.net/download/audio/mahmoud-husary/r1/",
+          "pattern": "{000}.mp3"
+        }
+      ]
+    }
+  }
+}
