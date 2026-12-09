@@ -1,0 +1,13 @@
+{
+  "latest_version": "1.0.0",
+  "min_required_version": "1.0.0",
+  "force_update": false,
+  "update_message": {
+    "ar": "",
+    "en": ""
+  },
+  "reciters_links": [
+    "https://cdn.jsdelivr.net/gh/GoldenQuran4k/app@main/app_config.json",
+    "https://githubusercontent.com"
+  ]
+}
