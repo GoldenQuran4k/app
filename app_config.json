@@ -7,7 +7,6 @@
     "en": ""
   },
   "reciters_links": [
-    "https://cdn.jsdelivr.net/gh/GoldenQuran4k/app@main/reciters.json",
-    "https://githubusercontent.com"
+    "https://raw.githubusercontent.com/GoldenQuran4k/app/main/reciters.json"
   ]
 }
